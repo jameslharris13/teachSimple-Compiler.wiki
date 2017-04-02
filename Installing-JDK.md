@@ -16,7 +16,7 @@ Navigate to where the cloned repository is saved on your computer and open up th
 ![Folder Directory](http://i63.tinypic.com/opxrap.png)
 
 ## Step 3
-Right click the antlr.bat file and select the edit with notepad ++ option.
+Right click the antlr.bat file and select the edit with option and use the text editor you have installed on your computer.
 ![Opening antlr.bat](http://i67.tinypic.com/j81lop.png)
 
 ## Step 4
@@ -42,8 +42,7 @@ Now you have the JDK version changed correctly on the antlr.bat file we need to 
 * java.bat
 * javac.bat
 
-The following line of code will appear in all three of the Windows Batch files. Select the line from the antlr.bat file and then paste it into all three batch files and save them all before closing notepad ++.
-
+The following line of code will appear in all three of the Windows Batch files. Select the line from the antlr.bat file and then paste it into all three batch files and save them all before closing your text editor.
 ![Line of code for Directory](http://i64.tinypic.com/2exvy3q.png)
 
 ## Step 7
