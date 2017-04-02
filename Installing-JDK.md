@@ -6,4 +6,4 @@ Download and install JDK from the official java website [official oracle website
 * JDK is installed using a simple set-up wizard.
 * Keep all default settings when installing.
 
-![JDK download page](http://imgur.com/TwWHVip)
+![JDK download page](http://i68.tinypic.com/slthfn.png)
