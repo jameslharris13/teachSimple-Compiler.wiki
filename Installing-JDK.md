@@ -34,5 +34,18 @@ To find the version of JDK you have installed on your machine simply have to nav
 
 ![Directory to X86 Program Files > Java ](http://i63.tinypic.com/2z9b9fq.png)
 
-Once you have found out the JDK version installed on your machine jump back to Step 4.
+Once you have found out the JDK version installed on your machine repeat Step 4.
+
+## Step 6
+Now you have the JDK version changed correctly on the antlr.bat file we need to repeat the same process for the following files:
+* grun.bat
+* java.bat
+* javac.bat
+
+The following line of code will appear in all three of the Windows Batch files. Select the line from the antlr.bat file and then paste it into all three batch files and save them all before closing notepad ++.
+
+![Line of code for Directory](http://i64.tinypic.com/2exvy3q.png)
+
+## Step 7
+You are now ready to start using Windows Powershell to use the project. Please refer to the "Getting started" section of the Wiki.
 
