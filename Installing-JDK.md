@@ -43,6 +43,7 @@ Now you have the JDK version changed correctly on the antlr.bat file we need to 
 * javac.bat
 
 The following line of code will appear in all three of the Windows Batch files. Select the line from the antlr.bat file and then paste it into all three batch files and save them all before closing your text editor.
+
 ![Line of code for Directory](http://i64.tinypic.com/2exvy3q.png)
 
 ## Step 7
