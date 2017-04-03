@@ -12,4 +12,4 @@
 
 **Teach Simple Cheatsheet**
 
-* [Primitives] (https://github.com/jameslharris13/teachSimple-Compiler/wiki/_new)
+* [Primitives](https://github.com/jameslharris13/teachSimple-Compiler/wiki/Primitives)
