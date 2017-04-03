@@ -17,3 +17,5 @@
 * [Collections](https://github.com/jameslharris13/teachSimple-Compiler/wiki/Collections)
 
 * [Functions](https://github.com/jameslharris13/teachSimple-Compiler/wiki/Functions)
+
+* [Iteration] (https://github.com/jameslharris13/teachSimple-Compiler/wiki/Iteration)
