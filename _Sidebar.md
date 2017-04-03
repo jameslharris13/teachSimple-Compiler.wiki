@@ -18,4 +18,4 @@
 
 * [Functions](https://github.com/jameslharris13/teachSimple-Compiler/wiki/Functions)
 
-* [Iteration] (https://github.com/jameslharris13/teachSimple-Compiler/wiki/Iteration)
+* [Iteration](https://github.com/jameslharris13/teachSimple-Compiler/wiki/Iteration)
