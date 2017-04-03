@@ -26,3 +26,7 @@ You will now need to change the version of ANTLR in each of the bat files.
 ![Changing ANTLR version](http://i66.tinypic.com/16apgms.png)
 
 The directory highlighted will need to be amended depending on the location you saved the complete-ANTLR jar files.
+
+## Step 5
+
+You are now ready to start running the project.
