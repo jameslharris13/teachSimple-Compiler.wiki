@@ -13,3 +13,5 @@
 **Teach Simple Cheatsheet**
 
 * [Primitives](https://github.com/jameslharris13/teachSimple-Compiler/wiki/Primitives)
+
+* [Collections](https://github.com/jameslharris13/teachSimple-Compiler/wiki/Collections)
