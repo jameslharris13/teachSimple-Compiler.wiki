@@ -11,3 +11,5 @@
 * [Windows Powershell](https://github.com/jameslharris13/teachSimple-Compiler/wiki/Windows-Powershell)
 
 **Teach Simple Cheatsheet**
+
+* [Primitives] (https://github.com/jameslharris13/teachSimple-Compiler/wiki/_new)
