@@ -54,3 +54,7 @@ The command `..\`tells Powershell that we are going up a folder from the current
 The command `\*` tells Powershell that we want to go down a folder from the current position.
 
 The command `cls` in Powershell clears the entire terminal window.
+
+## Error Handling ##
+
+* If the commands in this guide aren't working as described then the JDK directory/version hasn't been updated and you must refer back to the _**Installing JDK**_ section.
