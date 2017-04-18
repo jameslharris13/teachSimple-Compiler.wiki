@@ -49,11 +49,13 @@ The selected language will then be outputted, in this case JavaScript.
 
 ## Misc commands ##
 
-The command `..\`tells Powershell that we are going up a folder from the current position.
+The command `..\`tells PowerShell that we are going up a folder from the current position.
 
-The command `\*` tells Powershell that we want to go down a folder from the current position.
+The command `\*` tells PowerShell that we want to go down a folder from the current position.
 
-The command `cls` in Powershell clears the entire terminal window.
+The command `cls` in PowerShell clears the entire terminal window.
+
+The command `..\antlr.bat -o teachSimple -package teachSimple teachSimple.g4` in PowerShell compiles the grammar file.
 
 ## Error Handling ##
 
