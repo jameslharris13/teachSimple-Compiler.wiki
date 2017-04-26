@@ -8,13 +8,22 @@
 | `Character` | Show file differences that **haven't been** staged |
 | `Boolean` | Show file differences that **haven't been** staged |
 
-# Compare
+# Comparison
 
-| Comparison | Description |
+| Comparison Operator | Description |
 | --- | --- |
-| `<` | List all *new or modified* files |
-| `<=` | Show file differences that **haven't been** staged |
-| `>` | Show file differences that **haven't been** staged |
-| `>=` | Show file differences that **haven't been** staged |
-| `=` | Show file differences that **haven't been** staged |
-| `==` | Show file differences that **haven't been** staged |
+| `<` | Less than |
+| `<=` | Less than or equal to |
+| `>` | Greater than |
+| `>=` | Greater than or equal to |
+| `==` | Compare |
+
+# Arithmetic
+
+| Arithmetic Operator| Description |
+| --- | --- |
+| `+` | Plus |
+| `-` | Minus |
+| `*` | Multiply |
+| `/` | Divide |
+| `=` | Assign |
