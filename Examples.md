@@ -108,7 +108,7 @@
 	<br>`write('Function Declaraton')`
 <br>`END`
 
-# Example 10 Array declaration
+# Example 11 Array declaration
 `PROGRAM sample11`
 <br>`TYPE Array = ARRAY[15] OF Integer`
 <br>`BEGIN`
