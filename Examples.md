@@ -25,7 +25,7 @@
 <br>`VAR Counter:Integer`
 <br>`BEGIN`
 	<br>`FOR Counter = 1 TO 7 DO `
-	<br>	`write('Loop');`
+	<br>	`Write('Loop');`
 	<br>`Read`
 <br>`END`
 
